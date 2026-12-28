@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.ggvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FrameMixin", "MinecraftAccessor", "CameraAccessor", "GameRendererAccessor", "SkyMixin", "HandsMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
